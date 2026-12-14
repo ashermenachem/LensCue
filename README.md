@@ -2,9 +2,9 @@
 
 <img src="docs/assets/hero.svg" alt="LensCue — Your words. Right by the camera." width="100%" />
 
-**[Visit the LensCue website ↗](https://getlenscue.vercel.app)**
+**A voice-following teleprompter that keeps your script by your Mac’s camera.**
 
-**A small, voice-following teleprompter that connects to your Mac’s notch.**
+**[Download for Mac ↗](https://github.com/ashermenachem/LensCue/releases/latest)** · [See the live demo](https://getlenscue.vercel.app)
 
 Read at your own pace. Keep your notes close to the lens. Make space for a natural delivery.
 
